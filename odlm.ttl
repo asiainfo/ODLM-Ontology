@@ -7,7 +7,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix odlm: <http://asiainfo.com/odlm#> .
 @prefix ex:    <http://asiainfo.com/odlm-instances#> .
-
+ 
 # Ontology Declaration
 <http://asiainfo.com/odlm> a owl:Ontology ;
     rdfs:label "数据血缘本体" ;
