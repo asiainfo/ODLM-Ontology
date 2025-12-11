@@ -1,5 +1,5 @@
 ## ODLM 本体词汇表（Ontology Vocabulary）
-
+ 
 - **版本**: 1.0
 - **命名空间（base IRI）**: `http://asiainfo.com/odlm#`
 - **本体 IRI**: `http://asiainfo.com/odlm`
